@@ -1,1 +1,1 @@
-Welcome to the Code wiki!
+Welcome to the Code wiki! I currently only have **one** wiki page, and that is the page for the [Code API](https://github.com/Liamraystanley/Code/wiki/The-Code-API).
