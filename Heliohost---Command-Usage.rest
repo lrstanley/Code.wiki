@@ -3,10 +3,12 @@ Welcome to the Code wiki!
 
 A Quick Introduction
 ====================
+
 Code is a python IRC bot maintained and developed by `Liam Stanley <http://liamstanley.net>`_.
 
 Getting Started - HelioBot Usage
 -------------------------------------
+
 `The other commands that are usable by HelioBot <https://github.com/Liamraystanley/Code/wiki>`_
 `IRC Statistics <http://helio.liamstanley.net>`_
 `IRC Logs <http://heliolog.liamstanley.net>`_
