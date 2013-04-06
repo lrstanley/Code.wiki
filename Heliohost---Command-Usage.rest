@@ -10,6 +10,7 @@ Getting Started - HelioBot Usage
 `The other commands that are usable by HelioBot <https://github.com/Liamraystanley/Code/wiki>`_
 `IRC Statistics <http://helio.liamstanley.net>`_
 `IRC Logs <http://heliolog.liamstanley.net>`_
+
 Custom Features
 ---------------
 
@@ -19,6 +20,7 @@ Custom Features
 
 Custom Commands
 --------------- 
+
 > [username] fields are for if you with to private message the bot to auto respond to a user in a specific channel.
 * .signup <stevie/johnny/forum> [ssl] [username] - auto replies with what each server is good for, and links to signup.
 * .uptime - present a uptime bot link to see how long the two servers have been up.
