@@ -10,7 +10,9 @@ Getting Started - HelioBot Usage
 -------------------------------------
 
 `The other commands that are usable by HelioBot <https://github.com/Liamraystanley/Code/wiki>`_
+
 `IRC Statistics <http://helio.liamstanley.net>`_
+
 `IRC Logs <http://heliolog.liamstanley.net>`_
 
 Custom Features
