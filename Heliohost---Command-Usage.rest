@@ -1,0 +1,32 @@
+Welcome to the Code wiki!
+=========================
+
+A Quick Introduction
+====================
+Code is a python IRC bot maintained and developed by `Liam Stanley <http://liamstanley.net>`_.
+
+Getting Started - HelioBot Usage
+-------------------------------------
+`The other commands that are usable by HelioBot <https://github.com/Liamraystanley/Code/wiki>`_
+`IRC Statistics <http://helio.liamstanley.net>`_
+`IRC Logs <http://heliolog.liamstanley.net>`_
+Custom Features
+---------------
+
+* ability to be sent emails when a non admin-owner joins the channel
+* auto help replies, which are toggleable
+* many links to usable webpages, including but not limited to uptime bots, ns names, forum links, signup/registration links, renew/delete/suspended links, and more.
+
+Custom Commands
+--------------- 
+> [username] fields are for if you with to private message the bot to auto respond to a user in a specific channel.
+* .signup <stevie/johnny/forum> [ssl] [username] - auto replies with what each server is good for, and links to signup.
+* .uptime - present a uptime bot link to see how long the two servers have been up.
+* .ircstats - present a irc statistics webpage that is logged 24/7.
+* .logs - present a irc logging link, that lists every line said in the channel.
+* .helpon - turn "help" auto-reply on (when you leave the channel).
+* .helpoff - turn "help" auto-reply off (when you join the channel).
+* .help - basic help usage to new users.
+* .cmds - a in-complete list of cmds, :).
+* .account <scripts/queued/renew/delete/move/suspended> - various uses of links for account management.
+* .forums - present link to forums.
