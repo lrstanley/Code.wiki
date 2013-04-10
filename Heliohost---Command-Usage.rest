@@ -35,5 +35,5 @@ Custom Commands
 * .helpoff - turn "help" auto-reply off (when you join the channel).
 * .help - basic help usage to new users.
 * .cmds - a in-complete list of cmds, :).
-* .account <scripts/queued/renew/delete/move/suspended> - various uses of links for account management.
+* .account <scripts/queued/renew/delete/move/suspended> [username] - various uses of links for account management.
 * .forums - present link to forums.
