@@ -211,9 +211,27 @@ You can access variables from the config file by doing the follow: Code.config.n
 **code.say(myvar)**
     will print the contents of the variable "myvar" to the chatroom
 
-**Code.write(['JOIN'], channel)**
+**code.nick(newnick)**
+    will change the bots nickname to something that is 2-16 chars
+    long, and doesn't contain any illegal chars.
+
+**code.write(['JOIN'], channel)**
     this makes Code say a JOIN command to the IRC server to the
     join specified channel.
+
+**code.bold('my string')**
+    encodes the text/variable with IRC color coded carot notation.
+    basically, it bolds the inputed text.
+
+**code.italic('my string')**
+    same as above but italicizes the text/string.
+
+**code.underline('my string')**
+    again, same as above but underlined.
+
+**code.color('color here', 'mystring')**
+    encodes with colors using the same method as above.
+    More info here: https://github.com/Liamraystanley/Code/wiki/IRC-Color-Formatting
 
 **input.admin**
     is a variable that is a boolean of whether or not the current nick
@@ -274,4 +292,4 @@ Regardless if you know Python or are comfortable with Python you should still re
 
 If you have any comments or questions, Liam Stanley <http://liamstanley.net>.
 
-You can also reach Seme in #L (on irc.esper.net) and I frequent several channels including #coders and #hugs.
+You can also reach me in #L (on irc.esper.net).
