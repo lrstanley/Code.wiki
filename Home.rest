@@ -56,7 +56,8 @@ Features
 * .countdown <YYYY> <MM> <DD> - displays the time difference between now and a given date at 00:00Z
 * .twitter <UID/Username> - displays a tweet provided a given UID or Username. For example: ".twitter 302123537890693120" will return the tweet, "Warren Buffett and Brazilian investor to buy Heinz for $28 billion: http://on.cnn.com/UjzpNK" from this address, https://twitter.com/CNN/status/302123537890693120.
 * .write <command> - Code will send a raw IRC command to the server (owner only) type literally type out "\x01" and it will be replaced as the unprintable character.
-* .nick <newnick> - changes the nickname of the bot dynamically, and updates the source to auto use the new nickname. Remember that the nick must fit this criteria: 2-16 characters in length, not contain - as the first character, and must not contain the normal illegal IRC characters. If these are not met, it will throw a return None, aswell as a "Failed to change nickname!". - usable only by Owners.
+* .nick <newnick> - changes the nickname of the bot dynamically, and updates the source to auto use the new nickname. (Can break the bot if the nickname is registered or in use!) <-- to fix, just .nick (previous nick).
+* .sexymeter - rate a person by their sexiness.
 * there are more, that just haven't been documented.
 
 **ai.py**, is a bit more involved because it don't specifically have a "command" that triggers it. 
