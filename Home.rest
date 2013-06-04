@@ -40,7 +40,7 @@ Features
 * .quit - Disconnect from the network. (owner only)
 * .me <channel|nick> <message> - Do a /me to a given nick or channel. (admin only)
 * .lmgfty <search query> - provides a link to a Let Me Google That For You response to noobs.
-* .ask - Ask Code a yes or no question, and she'll respond randomly with yes or no. Also if you give her a list of items separated by ' or ' she'll randomly choose one of them.
+* .ask - Ask Code a yes or no question, and he'll respond randomly with yes or no. Also if you give her a list of items separated by ' or ' he'll randomly choose one of them.
 * .q - Randomly displays a quote.
 * .why - Randomly display a sentence that tries to explain 'why'.
 * `.blocks <https://github.com/myano/Code/wiki/Blocks>`_ - Allow manipulation of the blocklist. (You can block people from using Code on a nick and/or hostmask basis)
@@ -58,6 +58,9 @@ Features
 * .write <command> - Code will send a raw IRC command to the server (owner only) type literally type out "\x01" and it will be replaced as the unprintable character.
 * .nick <newnick> - changes the nickname of the bot dynamically, and updates the source to auto use the new nickname. (Can break the bot if the nickname is registered or in use!) <-- to fix, just .nick (previous nick).
 * .sexymeter - rate a person by their sexiness.
+* .(rock/paper/scissors) - Play some rock, paper, or scissors.
+* .roulette - play some russian roulette. nasty game!
+* .8ball - Use the magic of the eight ball to suffice your plans.
 * there are more, that just haven't been documented.
 
 **ai.py**, is a bit more involved because it don't specifically have a "command" that triggers it. 
@@ -66,7 +69,7 @@ Features
 Security
 --------
 
-If you give Code OP status she can moderate the channel as far as giving people voice and op status. As of the current set up only the admin listed in Code can give OP status to other people.
+If you give Code OP status he can moderate the channel as far as giving people voice and op status. As of the current set up only the admin listed in Code can give OP status to other people.
 
 * .voiceme - Gives the user + voice
 * .devoiceme - Removes voice for current user.
