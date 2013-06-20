@@ -249,6 +249,9 @@ You can access variables from the config file by doing the follow: Code.config.n
     contains a string of what channel a message was sent from
     this includes the # at the beginning of the channel name.
 
+**input.modules**
+    a list of currently loaded modules, that is loaded when the bot is loaded
+
 **f.rule = r'(.*)'**
     this rule will trigger the function 'f' every time a message is
     sent to the channel.
