@@ -61,6 +61,8 @@ Features
 * .(rock/paper/scissors) - Play some rock, paper, or scissors.
 * .roulette - play some russian roulette. nasty game!
 * .8ball - Use the magic of the eight ball to suffice your plans.
+* .urban <word> - Search Urban Dictionary. If no input, finds random definition.
+* .fml <#fml-id/Search> - Search FMyLife.com, find a FML by #ID. If no input, search for a random FML.
 * there are more, that just haven't been documented.
 
 **ai.py**, is a bit more involved because it don't specifically have a "command" that triggers it. 
