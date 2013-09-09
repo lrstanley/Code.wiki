@@ -17,8 +17,6 @@ Features
 * .beats - Returns the current internet time
 * .bytes <str> - Return the byte representation of <str>.
 * .u <regexp> - Search for a particular Unicode codepoint.
-* .ety <word> - Return a word's etymology.
-* .search <query> - Google for <query> and return the top result.
 * .calc <query> - Return the Frink calc for <query>.
 * .gc <query> - Return the Googlecount for <query>.
 * .head <URI> - Perform an HTTP HEAD on URI.
@@ -41,13 +39,12 @@ Features
 * .me <channel|nick> <message> - Do a /me to a given nick or channel. (admin only)
 * .lmgfty <search query> - provides a link to a Let Me Google That For You response to noobs.
 * .ask - Ask Code a yes or no question, and he'll respond randomly with yes or no. Also if you give her a list of items separated by ' or ' he'll randomly choose one of them.
-* .q - Randomly displays a quote.
+* .quote - Add/remove quotes from a database, and display them randomly.
 * .why - Randomly display a sentence that tries to explain 'why'.
-* `.blocks <https://github.com/myano/Code/wiki/Blocks>`_ - Allow manipulation of the blocklist. (You can block people from using Code on a nick and/or hostmask basis)
-* .nws - Query NOAA for warnings, watches or advisories for a given ZIP code or county, state pair.
+* .blocks - Allows manipulation of the blocklist. (You can block people from using Code on a nick and/or hostmask basis)
 * .fw <ZIP> - displays results from thefuckingweather.com
 * .fw city, state - displays results from thefuckingweather.com
-* .imdb or .movie <film name> - displays information from IMDB about a given film.
+* .movie <film name> - displays information from IMDB about a given film.
 * .rand <num> <num> - randomly picks a number between the two points. One number can be provided and Code will assume the other bound is 0.
 * .tell or .to <person> <message> - relays a message to a person the next time they say something anywhere Code is present.
 * .help <function_name> - displays help information if a function name is provided from the list returned by .commands
@@ -63,9 +60,12 @@ Features
 * .8ball - Use the magic of the eight ball to suffice your plans.
 * .urban <word> - Search Urban Dictionary. If no input, finds random definition.
 * .fml <#fml-id/Search> - Search FMyLife.com, find a FML by #ID. If no input, search for a random FML.
+* .lastfm <username> - get the last song a user listened to using last.fm.
+* .chuck - Get a random Chuck Norris fact.
+* [.op|.deop|.voice|.devoice|.kick|.ban|.unban|.quiet|.unquiet|.kickban|.topic] - all admin_channel.py commands to moderate/modify a channel.
 * there are more, that just haven't been documented.
 
-**ai.py**, is a bit more involved because it don't specifically have a "command" that triggers it. 
+**ai.py**, is a bit more involved because it doesnt't specifically have a "command" that triggers it. 
 **ai.py** - This is the "artificial intelligence module." This module tries to provide some interaction with Code. If you want a bot that only responds when spoken to, you might want to disable this module or just delete it.
 
 Security
