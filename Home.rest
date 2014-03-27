@@ -3,7 +3,7 @@ Welcome to the Code wiki!
 
 A Quick Introduction
 ====================
-Code is a python IRC bot maintained and developed by `Liam Stanley <http://liamstanley.net>`_.
+Code is a python IRC bot maintained and developed by `Liam Stanley <http://liamstanley.io>`_.
 
 Getting Started
 ---------------
@@ -65,16 +65,5 @@ Features
 * [.op|.deop|.voice|.devoice|.kick|.ban|.unban|.quiet|.unquiet|.kickban|.topic] - all admin_channel.py commands to moderate/modify a channel.
 * there are more, that just haven't been documented.
 
-**ai.py**, is a bit more involved because it doesnt't specifically have a "command" that triggers it. 
+**ai.py**, is a bit more involved because it doesn't specifically have a "command" that triggers it. 
 **ai.py** - This is the "artificial intelligence module." This module tries to provide some interaction with Code. If you want a bot that only responds when spoken to, you might want to disable this module or just delete it.
-
-Security
---------
-
-If you give Code OP status he can moderate the channel as far as giving people voice and op status. As of the current set up only the admin listed in Code can give OP status to other people.
-
-* .voiceme - Gives the user + voice
-* .devoiceme - Removes voice for current user.
-* .voice <user> - Gives "user" voice (only used for admin).
-* .opme - Gives OP status to who requests it. (only works for admin).
-* .op <user> - Gives OP status to "user". (only works for admin).
