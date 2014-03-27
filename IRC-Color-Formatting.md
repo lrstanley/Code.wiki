@@ -2,40 +2,16 @@ Most IRC clients will accept <a href="http://en.wikipedia.org/wiki/Caret_notatio
 
 <font size="+2">Colors </font>
 
-A new method has been created, to where, when defining a string you can simply:
+A new method has been created, to where, when defining a string you can simply use:
 
-    code.color('<color here>/<background color here>', 'string here')
-
-In the <color here> section, replace that with one of these: white, black, blue, green, red, brown, purple, orange, yellow, lime, teal, aqua, royal, pink, grey, or silver. as the same, for the <background color here>, replace with a color from above.
-Note, you can also just include the foreground color, and not the background color:
-
-    code.color('<color here>', myvariable)
-
-example:
-
-    code.color('red', 'Oh no! something went wrong here!')
-
-Other stylizing methods? Sure!:
-**bold**
+    mystring = '{color}{formattype}stuff here'\
     
-    code.bold('string')
-    code.bold(myvar)
+    # For example...
+    mystring = '{bold}{red}Ohh no! I got an error!'
 
-_Italic_
+Code will automatically parse and replace those variables in the string upon sending the string to things like `code.say()`, `code.msg()`, `code.reply()`, `code.notice()`, but will NOT replace those vairables if you use `write()` or `_write()`.
 
-    code.italic('string')
-    code.italic(myvar)
-
-or, underlined
-
-    code.underline('string')
-    code.underline(myvar)
-
-Also note, you can inset methods like so:
-    
-    code.color('red', code.bold(myvar))
-
-etc.
+Due to using `{variable}` in strings to make colors, this can cause an issue with the normal `str.format()` built into Python. If you use `str.format()` on a string that includes color formatting (using the method above..), call `code.format(str_with_colors).format(your stuff here)` to make it change those variables before it actually calls `str.format()`
 
 Old method:
 The general formula for colors are ^CN,M. 
