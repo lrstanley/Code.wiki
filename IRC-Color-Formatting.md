@@ -4,7 +4,7 @@ Most IRC clients will accept <a href="http://en.wikipedia.org/wiki/Caret_notatio
 
 A new method has been created, to where, when defining a string you can simply use:
 
-    mystring = '{color}{formattype}stuff here'\
+    mystring = '{color}{formattype}stuff here'
     
     # For example...
     mystring = '{bold}{red}Ohh no! I got an error!'
